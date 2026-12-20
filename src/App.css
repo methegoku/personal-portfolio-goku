@@ -1,110 +1,164 @@
 :root {
-    --background-color: #fff;
-    --btn-color: #0987f2;
-    --btn-text-color: #fff;
-    --project-card-bg: #ffffff00;
-    --text-color: #222;
-    --form-text-color: #555;
-    --footer-text-color: #888;
-    max-width: 800p;
-  }
-  
-  [data-theme='dark'] {
-    --background-color: #222;
-    --btn-color: #fff;
-    --btn-text-color: #222;
-    --project-card-bg: #fff;
-    --text-color: #fff;
-    --form-text-color: #fff;
-    --footer-text-color: #bbb;
-  }
-  
-  
-  body {
-    background-color: var(--background-color);
-    display: flex;
-    justify-content: center;
-    margin: 0 auto 60px;
-  }
-  
+  --background-color: #fff;
+  --btn-color: #0987f2;
+  --btn-text-color: #fff;
+  --accent: #0987f2;
+  --accent-soft: rgba(9, 135, 242, 0.2);
+  --card-bg: #f6f8fb;
+  --border-color: #e3e7ee;
+  --card-shadow: 0 14px 30px rgba(9, 135, 242, 0.15);
+  --nav-bg: rgba(255, 255, 255, 0.8);
+  --tag-bg: rgba(9, 135, 242, 0.1);
+  --text-color: #222;
+  --form-text-color: #555;
+  --footer-text-color: #888;
+}
+
+[data-theme='dark'] {
+  --background-color: #1b1b1f;
+  --btn-color: #fff;
+  --btn-text-color: #222;
+  --accent: #4aa8ff;
+  --accent-soft: rgba(74, 168, 255, 0.25);
+  --card-bg: #24252b;
+  --border-color: #34363e;
+  --card-shadow: 0 14px 30px rgba(0, 0, 0, 0.45);
+  --nav-bg: rgba(27, 27, 31, 0.8);
+  --tag-bg: rgba(74, 168, 255, 0.15);
+  --text-color: #fff;
+  --form-text-color: #fff;
+  --footer-text-color: #bbb;
+}
+
+html {
+  scroll-behavior: smooth;
+  scroll-padding-top: 80px;
+}
+
+body {
+  background-color: var(--background-color);
+  margin: 0 0 60px;
+  transition: background-color 300ms ease;
+}
+
+#root {
+  display: flex;
+  flex-direction: column;
+  gap: 80px;
+}
+
+h1,
+h2,
+h3,
+p {
+  color: var(--text-color);
+  margin: 0;
+  padding: 0;
+}
+
+h2,
+h3,
+p {
+  font-family: 'Roboto Mono', monospace;
+}
+
+h1,
+h2 {
+  text-transform: uppercase;
+}
+
+h2,
+h3 {
+  font-size: 20px;
+}
+
+h1 {
+  font-family: 'Rubik', sans-serif;
+}
+
+p {
+  font-size: 16px;
+  font-weight: 300;
+}
+
+.sectionTitle {
+  font-size: 36px;
+  margin-bottom: 40px;
+  position: relative;
+}
+
+.sectionTitle::after {
+  content: '';
+  display: block;
+  width: 50px;
+  height: 4px;
+  margin: 12px auto 0;
+  border-radius: 2px;
+  background-color: var(--accent);
+}
+
+.hover {
+  cursor: pointer;
+}
+
+/* Small technology tags used on project and experience cards */
+.tags {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px;
+}
+
+.tag {
+  font-family: 'Roboto Mono', monospace;
+  font-size: 12px;
+  color: var(--accent);
+  background-color: var(--tag-bg);
+  padding: 4px 10px;
+  border-radius: 20px;
+}
+
+/* Scroll-in animation, driven by common/useReveal.js */
+.reveal {
+  opacity: 0;
+  transform: translateY(30px);
+  transition: opacity 700ms ease, transform 700ms ease;
+}
+
+.reveal.visible {
+  opacity: 1;
+  transform: none;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  html { scroll-behavior: auto; }
+  .reveal { opacity: 1; transform: none; transition: none; }
+}
+
+@media (width >= 800px) {
   #root {
-    display: flex;
-    flex-direction: column;
-    gap: 60px;
+    gap: 120px;
   }
-  
-  h1,
-  h2,
-  h3,
-  p {
-    color: var(--text-color);
-    margin: 0;
-    padding: 0;
+  h1 {
+    font-size: 40px;
   }
-  
-  h2,
-  h3,
-  p {
-    font-family: 'Roboto Mono', monospace;
-  }
-  
-  h1,
-  h2 {
-    text-transform: uppercase;
-  }
-  
   h2,
   h3 {
+    font-size: 24px;
+  }
+  p {
     font-size: 20px;
   }
-  
-  h1 {
-    font-family: 'Rubik', sans-serif;
-  }
-  
-  p {
-    font-size: 16px;
-    font-weight: 300;
-  }
-  
   .sectionTitle {
-    margin-bottom: 30px;
+    font-size: 40px;
+    margin-bottom: 60px;
   }
-  
-  .hover {
-    cursor: pointer;
+}
+
+@media (width >= 1400px) {
+  #root {
+    gap: 160px;
   }
-  
-  @media (width >= 800px) {
-    #root {
-      gap: 100px;
-    }
-    h1 {
-      font-size: 40px;
-    }
-    h2,
-    h3 {
-      font-size: 24px;
-    }
-    p {
-      font-size: 20px;
-    }
-  
-    .sectionTitle {
-      margin-bottom: 60px;
-    }
-  
-    @media (width >= 1400px) {
-      #root {
-        gap: 200px;
-      }
-      h1 {
-        font-size: 48px;
-      }
-  
-      .sectionTitle {
-        margin-bottom: 75px;
-      }
-    }
+  h1 {
+    font-size: 48px;
   }
-  
+}

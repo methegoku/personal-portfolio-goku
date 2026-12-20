@@ -1,67 +1,140 @@
 .container {
-    display: flex;
-    flex-direction: column;
-    text-align: center;
-  
-    img {
-      max-width: 250px;
-      align-self: center;
-      background-color: var(--project-card-bg);
-      border-radius: 20px;
-    }
-  
-    a {
-      width: fit-content;
-      text-decoration: none;
-      color: #222;
-      transition: transform 200ms ease-in-out;
-      background-color: #88888860;
-      padding: 20px;
-      border-radius: 10px;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  text-align: center;
+  padding: 0 20px;
+}
 
-    }
-  
-    a:hover {
-      transform: scale(1.05);
-    }
-    h1{
-      font-size: 40px;
-    }
-  }
+.projectsContainer {
+  display: grid;
+  grid-template-columns: 1fr;
+  gap: 40px;
+  width: 100%;
+  max-width: 1000px;
+}
 
-  
-  .ProjectsContainer {
-    display: flex;
-    flex-wrap: wrap;
-    justify-content: center;
-    gap: 40px;
-    width: 100%;
-    max-width: 1200px;
-  }
+.card {
+  display: flex;
+  flex-direction: column;
+  background-color: var(--card-bg);
+  border: 1px solid var(--border-color);
+  border-radius: 16px;
+  overflow: hidden;
+  text-align: left;
+  transition: transform 250ms ease, box-shadow 250ms ease;
+}
 
-  h3 {
-    margin: 13px 0 5px;
-    font-size: 18px; 
-    max-width: 25ch;
-    margin-bottom: 10px; 
-  }
+.card:hover {
+  transform: translateY(-6px);
+  box-shadow: var(--card-shadow);
+}
 
-  p{
-    max-width: 25ch;
-    font-size: 15px;
-    margin: auto;
-  }
-  @media (width >= 800px) {
-    .ProjectsContainer {
-      flex-direction: row;
-      flex-wrap: wrap;
-      justify-content: space-evenly;
-      padding: 0 30px;
-    }
+.imageBox {
+  background: linear-gradient(135deg, var(--accent-soft), #88888820);
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  padding: 32px;
+}
 
-    p{
-      margin-top: 10px;
-    }
-    
+.icon {
+  display: flex;
+  font-size: 96px;
+  color: var(--accent);
+  transition: transform 300ms ease;
+}
+
+.card:hover .icon {
+  transform: scale(1.1) rotate(-4deg);
+}
+
+.label {
+  font-size: 12px !important;
+  font-weight: 500 !important;
+  text-transform: uppercase;
+  letter-spacing: 1px;
+  color: var(--accent);
+}
+
+.highlights {
+  margin: 0;
+  padding-left: 18px;
+}
+
+.highlights li {
+  font-family: 'Roboto Mono', monospace;
+  font-weight: 300;
+  font-size: 14px;
+  line-height: 1.6;
+  color: var(--text-color);
+}
+
+.imageBox img {
+  width: 180px;
+  height: 180px;
+  object-fit: cover;
+  border-radius: 20px;
+  background-color: #fff;
+  transition: transform 300ms ease;
+}
+
+.card:hover .imageBox img {
+  transform: scale(1.06);
+}
+
+.body {
+  display: flex;
+  flex-direction: column;
+  gap: 14px;
+  padding: 24px;
+  flex: 1;
+}
+
+.body h3 {
+  font-size: 20px;
+}
+
+.body p {
+  font-size: 15px;
+  line-height: 1.6;
+}
+
+.links {
+  display: flex;
+  gap: 12px;
+  margin-top: auto;
+  padding-top: 6px;
+}
+
+.links a {
+  font-family: 'Roboto Mono', monospace;
+  font-size: 14px;
+  font-weight: bold;
+  text-decoration: none;
+  padding: 10px 20px;
+  border-radius: 20px;
+  transition: transform 200ms ease, box-shadow 200ms ease;
+}
+
+.links a:hover {
+  transform: scale(1.05);
+}
+
+.primary {
+  background-color: var(--btn-color);
+  color: var(--btn-text-color);
+  box-shadow: 0 4px 4px rgba(0, 0, 0, 0.25);
+}
+
+.secondary {
+  border: 2px solid var(--text-color);
+  color: var(--text-color);
+}
+
+@media (width >= 800px) {
+  .projectsContainer {
+    grid-template-columns: repeat(2, 1fr);
   }
-  
+  .body p { font-size: 16px; }
+}

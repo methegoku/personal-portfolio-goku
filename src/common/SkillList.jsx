@@ -1,12 +1,10 @@
-import React from 'react'
-
-function SkillList({src, skill}) {
+function SkillList({ icon, skill }) {
   return (
     <span>
-        <img src = {src} alt = "checkmark icon"/>
-        <p>{skill}</p>
+      <i aria-hidden="true">{icon}</i>
+      <p>{skill}</p>
     </span>
-  )
+  );
 }
 
-export default SkillList
+export default SkillList;
