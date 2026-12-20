@@ -4,7 +4,7 @@ function Footer() {
   return (
     <section id="footer" className={styles.container}>
       <p>
-        &copy; 2024 methecreature. All rights reserved.
+        &copy; {new Date().getFullYear()} Gokul Elumalai · methecreature. All rights reserved.
       </p>
     </section>
   );
