@@ -25,8 +25,8 @@ function Hero() {
       <div className={styles.info}>
         <p className={styles.greeting}>Hi, I&apos;m</p>
         <h1>Gokul Elumalai</h1>
-        <h2>Java Full Stack Developer</h2>
-        <p className={styles.stack}>Spring Boot · ReactJS · Firebase</p>
+        <h2>Java &amp; Spring Boot Developer</h2>
+        <p className={styles.stack}>IT Analyst @ Nestavia Home Finance</p>
 
         <span className={styles.socials}>
           <a href="https://www.instagram.com/creatureofcomfort._._/" target="_blank" rel="noreferrer">
@@ -41,9 +41,9 @@ function Hero() {
         </span>
 
         <p className={styles.description}>
-          Computer Science Engineer who builds scalable applications end to end,
-          from clean backend APIs to dynamic front ends. Always learning, and
-          focused on shipping real-world solutions that make an impact.
+          Java-focused developer with 1.5 years building features for loan
+          systems at a housing-finance startup. I integrate vendor APIs, design
+          PostgreSQL databases and ship full-stack apps with Spring Boot and React.
         </p>
 
         <div className={styles.actions}>

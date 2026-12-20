@@ -47,8 +47,25 @@
   letter-spacing: 1px;
 }
 
-.highlight {
-  font-weight: 500 !important;
+.meta {
+  font-size: 13px !important;
+  opacity: 0.8;
+  margin-top: 2px !important;
+}
+
+.meta strong {
+  font-weight: 500;
+  color: var(--accent);
+}
+
+.card h3 a {
+  color: var(--text-color);
+  text-decoration: none;
+  transition: color 200ms ease;
+}
+
+.card h3 a:hover {
+  color: var(--accent);
 }
 
 .card ul {
@@ -57,7 +74,11 @@
   padding: 0;
   display: flex;
   flex-direction: column;
-  gap: 14px;
+  gap: 18px;
+}
+
+.card li p {
+  margin-top: 4px;
 }
 
 .card li {

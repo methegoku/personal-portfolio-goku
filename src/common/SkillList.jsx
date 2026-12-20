@@ -1,7 +1,7 @@
-function SkillList({ src, skill }) {
+function SkillList({ icon, skill }) {
   return (
     <span>
-      <img src={src} alt="" />
+      <i aria-hidden="true">{icon}</i>
       <p>{skill}</p>
     </span>
   );

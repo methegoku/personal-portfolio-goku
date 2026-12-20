@@ -61,8 +61,15 @@
     transform: translateY(-2px);
   }
 
-  img {
-    width: 14px;
+  i {
+    display: flex;
+    font-size: 18px;
+    color: var(--accent);
+    transition: transform 200ms ease;
+  }
+
+  span:hover i {
+    transform: scale(1.2);
   }
 
   p {

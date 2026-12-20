@@ -1,8 +1,8 @@
 import styles from './ProjectsStyles.module.css';
 import ProjectCard from '../../common/ProjectCard';
-import projects from '../../data/projects';
+import projects from '../../data/projects.jsx';
 
-// Projects come from src/data/projects.js. Add new ones there.
+// Projects come from src/data/projects.jsx. Add new ones there.
 function Projects() {
   return (
     <section id="projects" className={styles.container}>

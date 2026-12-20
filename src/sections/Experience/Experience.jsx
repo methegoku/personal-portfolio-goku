@@ -1,5 +1,5 @@
 import styles from './ExperienceStyles.module.css';
-import { experience } from '../../data/experience';
+import { experience } from '../../data/experience.jsx';
 
 function Experience() {
   return (

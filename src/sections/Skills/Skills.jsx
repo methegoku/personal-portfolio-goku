@@ -1,15 +1,9 @@
 import styles from './SkillStyles.module.css';
-import checkMarkIconDark from '../../assets/checkmark-dark.png';
-import checkMarkIconLight from '../../assets/checkmark-light.png';
 import SkillList from '../../common/SkillList';
-import { useTheme } from '../../common/ThemeContext';
-import skills from '../../data/skills';
+import skills from '../../data/skills.jsx';
 
-// Skill groups come from src/data/skills.js.
+// Skill groups and their icons come from src/data/skills.jsx.
 function Skills() {
-  const { theme } = useTheme();
-  const checkMarkIcon = theme === 'light' ? checkMarkIconLight : checkMarkIconDark;
-
   return (
     <section id="skills" className={styles.container}>
       <h1 className="sectionTitle reveal">Skills</h1>
@@ -20,7 +14,7 @@ function Skills() {
             <hr />
             <div className={styles.skillList}>
               {group.items.map((skill) => (
-                <SkillList key={skill} src={checkMarkIcon} skill={skill} />
+                <SkillList key={skill.name} icon={skill.icon} skill={skill.name} />
               ))}
             </div>
           </div>

@@ -31,10 +31,43 @@
 }
 
 .imageBox {
-  background-color: #88888830;
+  background: linear-gradient(135deg, var(--accent-soft), #88888820);
   display: flex;
   justify-content: center;
-  padding: 24px;
+  align-items: center;
+  padding: 32px;
+}
+
+.icon {
+  display: flex;
+  font-size: 96px;
+  color: var(--accent);
+  transition: transform 300ms ease;
+}
+
+.card:hover .icon {
+  transform: scale(1.1) rotate(-4deg);
+}
+
+.label {
+  font-size: 12px !important;
+  font-weight: 500 !important;
+  text-transform: uppercase;
+  letter-spacing: 1px;
+  color: var(--accent);
+}
+
+.highlights {
+  margin: 0;
+  padding-left: 18px;
+}
+
+.highlights li {
+  font-family: 'Roboto Mono', monospace;
+  font-weight: 300;
+  font-size: 14px;
+  line-height: 1.6;
+  color: var(--text-color);
 }
 
 .imageBox img {

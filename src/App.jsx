@@ -7,7 +7,7 @@ import Skills from './sections/Skills/Skills';
 import Education from './sections/Education/Education';
 import Contact from './sections/Contact/Contact';
 import Footer from './sections/Footer/Footer';
-import useReveal from './common/useReveal';
+import useReveal from './common/useReveal.jsx';
 
 function App() {
   useReveal();
